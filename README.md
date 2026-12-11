@@ -44,5 +44,3 @@ docker compose up --build --wait
 ```
 
 Open http://localhost:5173. The default AI provider is deterministic and does not need an API key. To stop the app while preserving local data, run `docker compose down`.
-
-The repository includes synthetic demo seed data and a short walkthrough in [docs/demo-script.md](docs/demo-script.md). Use only the synthetic `DEMO-*` workspace for demonstrations.
